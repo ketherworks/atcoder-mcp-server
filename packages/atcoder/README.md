@@ -99,7 +99,7 @@ npm run deploy:dry
 
 ## License
 
-Adapter source code is MIT licensed. Judge problem content and trademarks are not relicensed by
+Adapter source code is licensed under [MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`). Judge problem content and trademarks are not relicensed by
 this repository.
 
 
@@ -155,7 +155,7 @@ or:
 
 This project is intended for past-problem practice. Do not use this server during ongoing ABC, ARC, or AGC contests; AtCoder's current [generative-AI rules](https://info.atcoder.jp/entry/llm-rules-en) generally prohibit that use apart from narrowly defined translation.
 
-The adapter is community maintained, unofficial and is not affiliated with or endorsed by AtCoder Inc. Its MIT license covers the adapter source; AtCoder content remains subject to the [AtCoder Terms of Use](https://atcoder.jp/tos?lang=en).
+The adapter is community maintained, unofficial and is not affiliated with or endorsed by AtCoder Inc. Its MITNC-1.0 license covers the adapter source; AtCoder content remains subject to the [AtCoder Terms of Use](https://atcoder.jp/tos?lang=en).
 
 ## Implementation
 
@@ -185,4 +185,4 @@ Fixture tests do not contact AtCoder or deploy a Worker.
 
 ## License
 
-MIT. See `LICENSE`.
+MITNC-1.0 (`LicenseRef-MITNC-1.0`). See `LICENSE`.
